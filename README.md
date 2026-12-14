@@ -81,6 +81,7 @@ I will solve and upload Leetcode Solutions regularly.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0036-valid-sudoku) |
@@ -174,6 +175,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0018-4sum) |
 | [0217-contains-duplicate](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0242-valid-anagram) |
@@ -194,6 +196,7 @@ I will solve and upload Leetcode Solutions regularly.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0042-trapping-rain-water) |
