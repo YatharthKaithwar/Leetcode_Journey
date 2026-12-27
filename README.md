@@ -22,6 +22,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0012-integer-to-roman](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0202-happy-number) |
@@ -332,6 +333,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0042-trapping-rain-water](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0095-unique-binary-search-trees-ii) |
@@ -537,4 +539,8 @@ I will solve and upload Leetcode Solutions regularly.
 | [0184-department-highest-salary](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0184-department-highest-salary) |
 | [0584-find-customer-referee](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1757-recyclable-and-low-fat-products) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
