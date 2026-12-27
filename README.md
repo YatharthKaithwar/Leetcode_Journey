@@ -39,6 +39,7 @@ I will solve and upload Leetcode Solutions regularly.
 | ------- |
 | [0012-integer-to-roman](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0012-integer-to-roman) |
 | [0079-word-search](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0079-word-search) |
+| [0091-decode-ways](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0091-decode-ways) |
 | [0131-palindrome-partitioning](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0345-reverse-vowels-of-a-string) |
@@ -332,6 +333,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0045-jump-game-ii](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0095-unique-binary-search-trees-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
