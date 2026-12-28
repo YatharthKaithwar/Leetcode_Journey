@@ -30,6 +30,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0382-linked-list-random-node](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0382-linked-list-random-node) |
 | [0412-fizz-buzz](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0523-continuous-subarray-sum) |
+| [0593-valid-square](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0593-valid-square) |
 | [0779-k-th-symbol-in-grammar](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0779-k-th-symbol-in-grammar) |
 | [0973-k-closest-points-to-origin](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0973-k-closest-points-to-origin) |
 | [1512-number-of-good-pairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1512-number-of-good-pairs) |
@@ -524,6 +525,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Geometry
 |  |
 | ------- |
+| [0593-valid-square](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0593-valid-square) |
 | [0973-k-closest-points-to-origin](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
