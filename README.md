@@ -279,6 +279,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0938-range-sum-of-bst](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0938-range-sum-of-bst) |
 | [1020-number-of-enclaves](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1020-number-of-enclaves) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Breadth-First Search
 |  |
@@ -296,6 +297,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0994-rotting-oranges](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Union-Find
@@ -413,6 +415,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0703-kth-largest-element-in-a-stream](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0938-range-sum-of-bst](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -442,6 +445,7 @@ I will solve and upload Leetcode Solutions regularly.
 | [0703-kth-largest-element-in-a-stream](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0938-range-sum-of-bst](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Memoization
 |  |
 | ------- |
