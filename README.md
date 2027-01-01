@@ -66,6 +66,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0025-reverse-nodes-in-k-group) |
 | [0086-partition-list](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0086-partition-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
@@ -357,6 +358,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0347-top-k-frequent-elements](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0493-reverse-pairs) |
@@ -372,6 +374,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0493-reverse-pairs](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -505,6 +508,7 @@ I will solve and upload Leetcode Solutions regularly.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0973-k-closest-points-to-origin) |
@@ -549,4 +553,8 @@ I will solve and upload Leetcode Solutions regularly.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0062-unique-paths) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/YatharthKaithwar/Leetcode_Journey/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
